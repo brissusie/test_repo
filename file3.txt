@@ -1,0 +1,3 @@
+after git reset --soft add something here 
+add something to test git diff
+
